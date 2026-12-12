@@ -43,12 +43,7 @@ export const HeroSection = () => {
 
       {/* Content */}
       <div className="relative z-10 container mx-auto px-4 lg:px-8 text-center">
-        <motion.div
-          initial={{ opacity: 0, y: 40 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1, ease: "easeOut" }}
-          className="max-w-4xl mx-auto"
-        >
+        <div className="max-w-4xl mx-auto">
           {/* Tagline */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -62,18 +57,13 @@ export const HeroSection = () => {
           </motion.div>
 
           {/* Main Headline */}
-          <motion.h1
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.4, duration: 0.8 }}
-            className="font-display text-4xl md:text-6xl lg:text-7xl font-medium leading-tight mb-8"
-          >
+          <h1 className="font-display text-4xl md:text-6xl lg:text-7xl font-medium leading-tight mb-8">
             <span className="text-foreground">Aracın görünüşü</span>
             <br />
             <span className="text-foreground">bir detay değil.</span>
             <br />
             <span className="text-gradient-platinum">Bir duruş.</span>
-          </motion.h1>
+          </h1>
 
           {/* Subheadline */}
           <motion.p
@@ -117,7 +107,7 @@ export const HeroSection = () => {
           >
             İstanbul / Başakşehir
           </motion.p>
-        </motion.div>
+        </div>
       </div>
 
       {/* Scroll Indicator */}
